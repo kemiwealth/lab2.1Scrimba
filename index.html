@@ -9,22 +9,22 @@
         
         <link rel="stylesheet" href="style.css">
     </head>
-    <body class="contact-page">
+    <body role="contact-page" aria-label="contact-page">
         <main id="main">
             <!-- Form section -->
             <div class="contact-form-section">
-                <form>
+                <form aria-label="contact-form-section">
                     <h1 class="contact-form-heading">Reach <span>Out</span></h1>
                     <div class="contact-form-intro">Curious about something? Complete these fields and "get in touch", as you humans say. 🤙</div>
-                    <label for="name">Full name</label>
+                    <label for="name">Full name <span aria-hidden="true"></span></label>
                     <input class="contact-input" id="name" type="text" placeholder="Daniel Radcliffe" />
-                    <label for="email">Email</label>
+                    <label for="email">Email <span aria-hidden="true"></span></label>
                     <input class="contact-input" id="email" type="text" placeholder="da.real.harry@gmail.com" />
-                    <label for="message">Message</label>
+                    <label for="message">Message <span aria-hidden="true"></span></label>
                     <textarea class="contact-textarea" id="message" rows="4" cols="50" placeholder="Your message..."></textarea>
                     <button class="contact-submit-button" type="button" onclick="submitForm()">Send message 🎉</button>
                 </form>
-                <img class="contact-image" src="images/connect.jpg" alt="A robot hand and a human reaching for each other." />
+                <img class="contact-image" src="https://thumbs.dreamstime.com/b/artificial-intelligence-ai-robot-hand-reaching-out-to-human-technology-connection-concept-captivating-image-showing-symbolizing-399533815.jpg" alt="A robot hand and a human reaching for each other." />
             </div>
         </main>
     </body>
